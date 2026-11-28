@@ -1,5 +1,5 @@
 # E-Evidence delivery
-- [ ] Correct unsupported claims in the defence bundle and updated client narrative.
-- [ ] Include original evidence files and the unaltered video as PDF attachments.
-- [ ] Compare the earlier brief, cite research sources, and identify counsel's remaining checks.
-- [ ] Inspect every final page and deliver the reviewed PDFs.
+- [x] Apply the 28 November final factual corrections to both PDFs, with no further factual questions.
+- [x] Preserve original evidence and unaltered video; distinguish client statements from independent proof.
+- [x] Keep legal research, comparison, plain meanings and PRIVATE Part 9; leave only standard court-file checks.
+- [x] Check every page and naira symbol; fix the exhibit-caption overlap and prepare final PDF delivery.
