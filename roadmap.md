@@ -1,4 +1,8 @@
 # E-Evidence delivery
+- [x] Prepare formal motion on notice, supporting affidavit and written address from final client facts.
+- [x] Include proposed order, exhibit schedule, unsigned electronic-evidence certificate forms and original video; fabricate no execution/service.
+- [x] Check order wording and limited legal bases; inspect all 50 PDF pages and 13 Word-rendered pages, with no layout defects found.
+- [x] Prepare editable papers and printable assembly for delivery; counsel must verify final caption/procedure, execute and arrange oath/service before filing.
 - [x] Remove Part 9 and related private-section references; remove superseded draft attachments and preserve evidence/video.
 - [x] Recheck complete histories of four addresses and two-hop buyer-output spends; verify funding links, amounts, fees and times.
 - [x] Inspect all 30 revised pages: no clipping or overlap found; prepare the updated bundle for delivery.
