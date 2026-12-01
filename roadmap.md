@@ -12,3 +12,8 @@
 - [x] Check every page and naira symbol; fix the exhibit-caption overlap and prepare final PDF delivery.- [x] Enlarge text for printing (11.5–12pt body) in bundle, narrative and court papers; check all pages.
 - [x] Make court papers counsel-neutral; merged into one complete court file
 - [x] Registry-ready filing version: cover, index, stamp boxes, no draft marks
+# Motion Court Papers (1 Dec)
+- [ ] One consolidated 40–50 page "Motion Court Papers", structured like Paystack's originating motion, formal legal language, plain order of papers.
+- [ ] Argue Paystack's case rests only on a clerk's hearsay affidavit, no proof of unauthorised transfer.
+- [ ] Use current Nigerian laws/regulations (CBN, Evidence Act 2023, FHC Rules 2019) checked by search.
+- [ ] Final full-page check: no errors, no AI-style wording or symbols.
