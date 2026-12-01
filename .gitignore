@@ -33,3 +33,4 @@ dist-ssr
 
 # Downloadable case PDFs served from the preview (kept out of the repo)
 public/*.pdf
+.sup/
