@@ -14,6 +14,6 @@
 - [x] Registry-ready filing version: cover, index, stamp boxes, no draft marks
 # Motion Court Papers (1 Dec)
 - [ ] One consolidated 40–50 page "Motion Court Papers", structured like Paystack's originating motion, formal legal language, plain order of papers.
-- [ ] Argue Paystack's case rests only on a clerk's hearsay affidavit, no proof of unauthorised transfer.
+- [ ] Challenge the sufficiency of Paystack's affidavit and exhibits; do not misstate sworn evidence or attached records as no evidence.
 - [ ] Use current Nigerian laws/regulations (CBN, Evidence Act 2023, FHC Rules 2019) checked by search.
 - [ ] Final full-page check: no errors, no AI-style wording or symbols.
